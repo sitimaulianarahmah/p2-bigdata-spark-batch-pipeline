@@ -1,4 +1,10 @@
+data/raw/*
+data/clean/*
+data/curated/*
+data/serving/*
 venv/
+__pycache__/
+*.logvenv/
 data/
 *.parquet
 __pycache__/
